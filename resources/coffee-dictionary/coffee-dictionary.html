@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+ 
+<html>
+    <head>
+    <!-- My Styles & Scripts -->
+    <link rel="stylesheet" type="text/css" href="coffee-dictionary-styles.css">
+    <script src="coffee-dictionary-service.js"></script>
+
+        <!-- jQuery -->
+        <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js"></script>
+        <script src="https://code.jquery.com/jquery-3.3.1.slim.min.js" integrity="sha384-q8i/X+965DzO0rT7abK41JStQIAqVgRVzpbzo5smXKp4YfRvH+8abtTE1Pi6jizo" crossorigin="anonymous"></script>
+
+        <!-- Bootstrap -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz" crossorigin="anonymous"></script>
+        <script src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js" integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r" crossorigin="anonymous"></script>
+
+        <!-- Icons -->
+        <link rel="icon" href="../../images/icon.png">
+        <script src="https://kit.fontawesome.com/4b72a40324.js" crossorigin="anonymous"></script>
+
+        <!-- Fonts -->
+        <link href="https://fonts.googleapis.com/css?family=Titillium+Web&display=swap" rel="stylesheet">
+
+    <!-- Metadata -->
+    <title>Coffee Dictionary</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> 
+        
+        <!-- Run table populate on load -->
+        <script> document.addEventListener('DOMContentLoaded', () => onLoad()) </script>
+    </head>
+
+    <body>
+        <nav class="navbar bg-danger">
+            <div class="container-fluid ">
+                <span class="navbar-brand text-light">
+                    <img src="../../images/icon.png" alt="Logo" width="32" height="32" class="d-inline-block align-text-top">
+                    Coffee Dictionary
+                </span> 
+            </div>
+        </nav>
+
+        <!-- Brief intro / instructions -->
+        <div class="container mt-3">
+            <div class="card">
+                <div class="card-header">
+                    Browse coffees and recipes
+                </div>
+                <div class="card-body">
+                    <p class="card-text">Use the search box below to find coffees. Click a coffee to view its recipes and steps.</p>
+                    <div class="input-group">
+                        <span class="input-group-text text-align-center">
+                            <i class="fas fa-cogs" for="input--grinder"></i>
+                        </span>
+                        <input id="input--grinder" type="text" class="form-control" placeholder="Pick a grinder" disabled>
+                        <button type="button" class="btn btn-primary dropdown-toggle dropdown-toggle-split" data-bs-toggle="dropdown" aria-expanded="false">
+                            <span class="visually-hidden">Toggle Dropdown</span>
+                        </button>
+                        <ul id="dropdown--grinders" class="dropdown-menu w-100">
+                            <li><button id="grinder-option--all" class="dropdown-item active" type="button" onclick="setGrinderFilter('All')">All</button></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <!-- Generated dropdown options -->
+                        </ul>
+                        <button id="btn--clear-grinder" class="btn btn-danger" onclick="clearGrinderFilter()"><i class="fas fa-trash" aria-hidden="true"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="container mt-3">
+            <div class="input-group mb-3">
+                <span class="input-group-text text-align-center">
+                    <i class="fas fa-binoculars" for="input--search"></i>
+                    <span class="spinner-border spinner-border-sm d-none" for="input--search"></span>
+                </span>
+                <input id="input--search" type="text" class="form-control" placeholder="Search">
+                <button id="btn--clear-search" class="btn btn-danger" onclick="clearSearchContext()"><i class="fas fa-trash" aria-hidden="true"></i></button>
+            </div>
+
+            <table class="table table-striped table-hover">
+                <thead class="table-dark">
+                    <tr>
+                    <th scope="col"></th>
+                    <th scope="col">Coffee</th>
+                    <th scope="col">Roaster / Origins</th>
+                    <th scope="col">Recipes</th>
+                    </tr>
+                </thead>
+                <tbody id="tbody--coffees" class="table-group-divider">
+                    <!-- Coffee rows will be dynamically inserted here -->
+                </tbody>
+            </table>
+        </div>
+    </body>
+</html>

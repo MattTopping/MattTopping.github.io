@@ -1,0 +1,68 @@
+{
+    "coffees": [
+        {
+            "roaster": "The Maillard Project",
+            "name": "Feature One (v4.4)",
+            "country": ["Brazil", "Ethiopia", "Colombia", "Nicaragua"],
+            "region": null,
+            "metresAboveSeaLevel": null,
+            "process": "Natural/Wine",
+            "tastingNotes": ["Milk Chocolate", "Creme Brulee", "Berries"],
+            "recipes": [
+                {
+                    "grind": "1.8",
+                    "grinder": "Timemore 078s",
+                    "brewMethod": "Espresso",
+                    "weightIn": 19,
+                    "weightOut": 38,
+                    "extractionTime": 20,
+                    "extractionTimeUnits": "Seconds",
+                    "notes": "Winey. Good with milk."
+                },
+                {
+                    "grind": "18",
+                    "grinder": "Timemore 078s",
+                    "brewMethod": "Cold Brew",
+                    "weightIn": 80,
+                    "weightOut": 1080,
+                    "extractionTime": 8,
+                    "extractionTimeUnits": "Hours",
+                    "notes": "Smooth and chocolatey."
+                },
+                {
+                    "grind": "6",
+                    "grinder": "Timemore 078s",
+                    "brewMethod": "Pour Over",
+                    "weightIn": 16,
+                    "weightOut": 256,
+                    "extractionTime": 140,
+                    "extractionTimeUnits": "Seconds",
+                    "steps": [
+                        {
+                            "name": "bloom",
+                            "waterG": 40,
+                            "duration": 30,
+                            "durationUnits": "Seconds",
+                            "notes": "Pour 40g, let bloom"
+                        },
+                        {
+                            "name": "stage1",
+                            "waterG": 120,
+                            "duration": 45,
+                            "durationUnits": "Seconds",
+                            "notes": "Slow circular pour to 160g total"
+                        },
+                        {
+                            "name": "stage2",
+                            "waterG": 256,
+                            "duration": 65,
+                            "durationUnits": "Seconds",
+                            "notes": "Finish pour to target 256g total"
+                        }
+                    ],
+                    "notes": "Sweet and balanced with a clean finish."
+                }
+            ]
+        }
+    ]
+}
