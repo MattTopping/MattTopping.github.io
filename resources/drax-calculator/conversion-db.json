@@ -11,6 +11,13 @@
                     "numOfPlates": 20,
                     "pulleyRatio": 2
                 },
+                { 
+                    "machineName": "Shoulder Press",
+                    "totalStackWeight": 75,
+                    "numOfStacks": 1,
+                    "numOfPlates": 15,
+                    "pulleyRatio": 1
+                },
                 {
                     "machineName": "Lying Leg Curl",
                     "totalStackWeight": 75, 
