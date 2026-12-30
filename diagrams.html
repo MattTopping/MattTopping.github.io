@@ -25,23 +25,180 @@
     <!-- Draw.io CDN -->
     <script type="text/javascript" src="https://viewer.diagrams.net/js/viewer-static.min.js" defer></script>
 </head>
-    <body>
-        <div class="mxgraph" style="max-width:100%; background-color:#1e1e1e; border:1px solid #333; border-radius:6px;" data-mxgraph='{
-            "highlight": "#3b82f6",
-            "nav": true,
-            "resize": true,
-            "toolbar": "lightbox",
-            "dark-mode": "dark",
-            "url": "https://matthewtopping.com.au/resources/diagrams/pedalboards/mdt-primary.xml"
-        }'></div>
+    <body>       
+        <nav id="navigation" class="navbar sticky-top navbar-expand-lg navbar-light bg-light util__border-topAccent">
+            <div class="container">
+                <a class="navbar-brand" href="#">
+                    <img src="images/icon.png" alt="" width="45" height="45" class="d-inline-block aslign-text-middle">
+                    Matthew Topping
+                </a>
+                <button class="navbar-toggler"  type="button" data-bs-toggle="collapse" data-bs-target="#navbarNavDropdown" aria-controls="navbarNavDropdown" aria-expanded="false" aria-label="Toggle navigation">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+                <div class="collapse navbar-collapse justify-content-end" id="navbarNavDropdown">
+                    <ul class="navbar-nav">
+                        <a class="btn btn-outline-dark" style="margin: 0 1rem;" href="resources/matthew-topping-resume.pdf" role="button">View Resume</a>
+                        <li class="nav-item">
+                            <a class="nav-link disabled">About Matt</a>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                              Creative Arts Services
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a class="dropdown-item disabled">Pedalboard Builds</a></li>
+                                <li><a class="dropdown-item disabled">Music</a></li>
+                                <li><a class="dropdown-item disabled">Photography & Videography</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item dropdown">
+                            <a class="nav-link dropdown-toggle" id="navbarDropdownMenuLink" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                              IT Services
+                            </a>
+                            <ul class="dropdown-menu" aria-labelledby="navbarDropdownMenuLink">
+                                <li><a class="dropdown-item disabled">Web Development</a></li>
+                                <li><a class="dropdown-item disabled">Dynamics 365 Consulting</a></li>
+                            </ul>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link disabled">Career History</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" type="button" data-bs-toggle="offcanvas" data-bs-target="#contactPane" aria-controls="contactPane">Contact</a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </nav>
+        
+        <section class="py-5 text-center container">
+            <div class="row py-lg-5">
+                <div class="col-lg-6 col-md-8 mx-auto">
+                    <h1 class="fw-light">
+                        Custom Pedalboard Portfolio
+                    </h1>
+                    <p class="lead text-body-secondary">
+                        Take a look below at some of the pedalboards I have built over the last few years. Select a full build profiles below or quick links on some areas of interest.
+                    </p>
+                    <p>
+                        <a href="#" class="btn btn-primary my-2">
+                            Custom Fabrication.
+                        </a>
+                        <a href="#" class="btn btn-secondary my-2">
+                            Details Matter.
+                        </a>
+                    </p>
+                </div>
+            </div>
+        </section>
 
-        <div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph='{
-            "highlight": "#0000ff",
-            "nav": true,
-            "resize": true,
-            "toolbar": "lightbox",
-            "url": "https://matthewtopping.com.au/resources/diagrams/pedalboards/mdt-secondary.xml"
-        }'></div>
+        <div class="album py-5 bg-body-tertiary">
+            <div class="container">
+                <div class="row row-cols-1 row-cols-sm-2 row-cols-md-3 g-3">
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#55595c">
+                                </rect>
+                            </svg>
+                            <div class="card-body">
+                                <h5 class="card-title">Fully Wireless Fly Rig</h5>
+                                <p class="card-text">
+                                    Rack grade wireless IEMs and lead, all bundled in a compact flight case. Drop, plug & play. 
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">
+                                            View More.
+                                        </button>
+                                    </div>
+                                    <small class="text-body-secondary">
+                                        Phat Sauce Management
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#55595c">
+                                </rect>
+                            </svg>
+                            <div class="card-body">
+                                <h5 class="card-title">Tiny & Portable</h5>
+                                <p class="card-text">
+                                    Long walk for a load in? Player where there is no power? Tiny rig with wireless lead and midi control.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary">
+                                            View More.
+                                        </button>
+                                    </div>
+                                    <small class="text-body-secondary">
+                                        Matthew Topping
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col">
+                        <div class="card shadow-sm">
+                            <svg aria-label="Placeholder: Thumbnail" class="bd-placeholder-img card-img-top" height="225" preserveAspectRatio="xMidYMid slice" role="img" width="100%" xmlns="http://www.w3.org/2000/svg">
+                                <rect width="100%" height="100%" fill="#55595c">
+                                </rect>
+                            </svg>
+                            <div class="card-body">
+                                <h5 class="card-title">Soloist PA & Guitar Combo</h5>
+                                <p class="card-text">
+                                    Day in, day out board pre-wired for your residency. Compact board designed for a 2 handed load in.
+                                </p>
+                                <div class="d-flex justify-content-between align-items-center">
+                                    <div class="btn-group">
+                                        <button type="button" class="btn btn-sm btn-outline-secondary disabled">
+                                            View More.
+                                        </button>
+                                    </div>
+                                    <small class="text-body-secondary">
+                                        Evan Osborne.
+                                    </small>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="container">            
+            <div class="mxgraph" style="max-width:100%; background-color:#1e1e1e; border:1px solid #333; border-radius:6px;" data-mxgraph='{
+                "highlight": "#3b82f6",
+                "nav": true,
+                "resize": true,
+
+                "dark-mode": "dark",
+                "url": "https://matthewtopping.com.au/resources/diagrams/pedalboards/mdt-primary.xml"
+            }'></div>
+        </div>
+
+        <div class="container"> 
+            <div class="mxgraph" style="max-width:100%;border:1px solid transparent;" data-mxgraph='{
+                "highlight": "#0000ff",
+                "nav": true,
+                "resize": true,
+                "toolbar": "lightbox",
+                "url": "https://matthewtopping.com.au/resources/diagrams/pedalboards/mdt-secondary.xml"
+            }'></div>
+        </div>
+            
+        <div class="container">    
+            <footer class="pt-3 mt-4 text-secondary fw-light border-top my-5">
+                <div class="util__sizing-w100 d-flex flex-row">
+                    <div class="flex-grow-1">&copy; 2027 Matthew Topping</div>
+                    <div class="mt-auto">ABN <a class="text-reset" href="https://abr.business.gov.au/ABN/View?id=49683491551">49 683 491 551</a></div>
+                </div>
+            </footer>
+        </div>
     </body>
 </html>
 
